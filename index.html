@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TechEdu Lab · 기술·공학·피지컬AI 교안 모음</title>
+<meta name="description" content="기술 수업, 공학 수업, 피지컬AI, 교원 AI 연수, 디지털새싹 교안과 실습 도구를 모아 둔 곳">
+<style>
+  :root {
+    --bg: #f7f6f2; --card: #ffffff; --ink: #1d1d1b; --muted: #6b6b66; --line: #e4e2dc;
+    --ai: #2f6fde; --eng: #d9772b; --sec: #2a9d6f; --train: #8a4fd1;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #151514; --card: #1f1f1d; --ink: #eeeeea; --muted: #a3a39c; --line: #33332f; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink);
+    font-family: "Pretendard", "Apple SD Gothic Neo", "Malgun Gothic", system-ui, sans-serif; line-height: 1.6; }
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 56px 24px 80px; }
+  header h1 { font-size: clamp(28px, 4vw, 40px); margin: 0 0 8px; letter-spacing: -0.02em; }
+  header p { margin: 0; color: var(--muted); font-size: 17px; }
+  nav { display: flex; flex-wrap: wrap; gap: 8px; margin: 28px 0 8px; }
+  nav a { text-decoration: none; color: var(--ink); border: 1px solid var(--line); background: var(--card);
+    padding: 6px 14px; border-radius: 999px; font-size: 14px; }
+  nav a:hover { border-color: var(--ink); }
+  section { margin-top: 44px; }
+  section h2 { font-size: 20px; margin: 0 0 4px; display: flex; align-items: center; gap: 10px; }
+  section h2::before { content: ""; width: 10px; height: 10px; border-radius: 3px; background: var(--c); }
+  section > p { margin: 0 0 16px; color: var(--muted); font-size: 15px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 14px; }
+  .card { display: block; text-decoration: none; color: inherit; background: var(--card); border: 1px solid var(--line);
+    border-radius: 14px; padding: 18px 18px 16px; border-top: 3px solid var(--c); transition: transform .12s, box-shadow .12s; }
+  .card:hover { transform: translateY(-2px); box-shadow: 0 6px 18px rgba(0,0,0,.08); }
+  .card h3 { margin: 0 0 6px; font-size: 16px; }
+  .card p { margin: 0; color: var(--muted); font-size: 14px; }
+  .tags { margin-top: 10px; display: flex; gap: 6px; flex-wrap: wrap; }
+  .tags span { font-size: 12px; color: var(--muted); border: 1px solid var(--line); border-radius: 6px; padding: 1px 7px; }
+  footer { margin-top: 64px; color: var(--muted); font-size: 13px; border-top: 1px solid var(--line); padding-top: 18px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>TechEdu Lab</h1>
+    <p>기술·공학 수업, 피지컬AI, 교원 AI 연수, 디지털새싹 교안과 실습 도구를 모아 둔 곳입니다.</p>
+  </header>
+
+  <nav>
+    <a href="#physical-ai">피지컬AI</a>
+    <a href="#engineering">기술·공학 수업</a>
+    <a href="#digital">정보보안·디지털새싹</a>
+    <a href="#training">교원 연수</a>
+  </nav>
+
+  <section id="physical-ai" style="--c: var(--ai)">
+    <h2>피지컬AI</h2>
+    <p>시뮬레이션에서 학습시키고 실제 로봇·보드로 옮기는 수업</p>
+    <div class="grid">
+      <a class="card" href="/physical-ai-lab/">
+        <h3>피지컬AI 실습실</h3>
+        <p>시뮬레이션에서 직접 학습시키고 로봇으로 옮기기 직전까지</p>
+        <div class="tags"><span>강화학습</span><span>로봇</span><span>공개수업</span></div>
+      </a>
+      <a class="card" href="/microbit-ai-control/">
+        <h3>micro:bit AI 제어</h3>
+        <p>얼굴·손·자세·사물·음성 인식으로 micro:bit를 움직이기</p>
+        <div class="tags"><span>micro:bit</span><span>디지털새싹</span></div>
+      </a>
+      <a class="card" href="/aloha_ik/">
+        <h3>로봇팔 IK 체험</h3>
+        <p>역기구학으로 로봇팔 끝점을 움직여 보는 시뮬레이터</p>
+        <div class="tags"><span>로봇팔</span><span>역기구학</span></div>
+      </a>
+    </div>
+  </section>
+
+  <section id="engineering" style="--c: var(--eng)">
+    <h2>기술·공학 수업</h2>
+    <p>구조, 기구, 기계요소를 직접 설계하고 실험하는 도구</p>
+    <div class="grid">
+      <a class="card" href="/Chopstick_Lab_3D/">
+        <h3>나무젓가락 트러스 실험실 3D</h3>
+        <p>트러스를 3D로 설계하고 하중을 걸어 보는 실험실</p>
+        <div class="tags"><span>구조</span><span>트러스</span></div>
+      </a>
+      <a class="card" href="/truss-simulator/">
+        <h3>나무젓가락 트러스 시뮬레이터</h3>
+        <p>2D 트러스 설계와 하중 시험</p>
+        <div class="tags"><span>구조</span><span>트러스</span></div>
+      </a>
+      <a class="card" href="/four-bar-linkage-simulator/">
+        <h3>4절 링크 궤적 합성</h3>
+        <p>원하는 궤적을 그리는 4절 링크 설계</p>
+        <div class="tags"><span>기구</span><span>링크</span></div>
+      </a>
+      <a class="card" href="/disk_generator/">
+        <h3>TT모터 회전원판 생성기</h3>
+        <p>4절 링크 수업용 회전원판 도면 만들기</p>
+        <div class="tags"><span>기구</span><span>제작</span></div>
+      </a>
+      <a class="card" href="/gear-generator/">
+        <h3>기어 설계 도구</h3>
+        <p>잇수·모듈을 정해 기어를 설계하고 내보내기</p>
+        <div class="tags"><span>기계요소</span><span>기어</span></div>
+      </a>
+      <a class="card" href="/anatomy-casebook/">
+        <h3>공학 해부도 사례집</h3>
+        <p>아이소메트릭 해부도 9종과 인터랙티브 교육판</p>
+        <div class="tags"><span>제품 분석</span><span>구조</span></div>
+      </a>
+      <a class="card" href="/arduino_html/LEAD_Frame_%EC%8B%9C%EA%B0%81%EC%9E%90%EB%A3%8C_%ED%86%B5%ED%95%A9%EB%B3%B8.html">
+        <h3>LEAD Frame 시각자료</h3>
+        <p>아두이노 수업 시각자료 통합본</p>
+        <div class="tags"><span>아두이노</span></div>
+      </a>
+    </div>
+  </section>
+
+  <section id="digital" style="--c: var(--sec)">
+    <h2>정보보안·디지털새싹</h2>
+    <p>체험으로 배우는 디지털 안전</p>
+    <div class="grid">
+      <a class="card" href="/Cybersecurity/">
+        <h3>비밀번호 보안 체험</h3>
+        <p>비밀번호, OSINT, 큐싱, USB 해킹을 직접 체험하는 정보보안 교육</p>
+        <div class="tags"><span>정보보안</span><span>디지털새싹</span></div>
+      </a>
+    </div>
+  </section>
+
+  <section id="training" style="--c: var(--train)">
+    <h2>교원 연수</h2>
+    <p>교원 대상 AI 연수 교안과 실습 도구</p>
+    <div class="grid">
+      <a class="card" href="/lectures/">
+        <h3>강의 자료실</h3>
+        <p>연수 교안과 실습 도구 (교안은 암호로 보호됨)</p>
+        <div class="tags"><span>교원 연수</span><span>AI</span></div>
+      </a>
+      <a class="card" href="https://github.com/techedu-lab/aside-guide">
+        <h3>Aside 설치 안내</h3>
+        <p>Windows 11 최소 설치 안내</p>
+        <div class="tags"><span>설치 안내</span></div>
+      </a>
+    </div>
+  </section>
+
+  <footer>TechEdu Lab · 기술 교사가 수업과 연수에서 쓰는 자료를 모읍니다.</footer>
+</div>
+</body>
+</html>
